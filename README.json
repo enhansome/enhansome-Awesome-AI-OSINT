@@ -60,7 +60,7 @@
                 "open_issues": 0,
                 "owner": "arxhr007",
                 "repo": "Aliens_eye",
-                "stars": 4962,
+                "stars": 4972,
                 "topics": [
                   "account-enumeration",
                   "cli",
@@ -99,11 +99,11 @@
                 "id": 700760709,
                 "language": "Python",
                 "license": "EUPL-1.2",
-                "last_commit": "2026-11-28T16:56:10Z",
+                "last_commit": "2026-11-30T17:13:43Z",
                 "open_issues": 186,
                 "owner": "taranis-ai",
                 "repo": "taranis-ai",
-                "stars": 1250,
+                "stars": 1249,
                 "topics": [
                   "artificial-intelligence",
                   "cybersecurity",
@@ -160,7 +160,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:46:18.528Z",
+    "last_updated": "2026-11-30T23:29:21.462Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of articles, videos, and tools related to the use of AI for OSINT.",
