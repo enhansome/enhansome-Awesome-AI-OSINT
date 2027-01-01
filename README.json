@@ -5,36 +5,40 @@
       "items": [
         {
           "node_type": "item",
-          "title": "OSINT Tools MCP Server",
-          "description": "frishtik/osint-tools-mcp-server",
+          "title": "Insomnia Security MCP (CQR Cybersecurity LLC)",
+          "description": "159 native cybersecurity, multi-language SAST/taint, live secret validation, SCA/SBOM, Web DAST, OSINT, 21,100+ 1-Day CVE verification, 29-protocol enumeration & Outbound Internal Network Tunnel v4.0 MCP tools (, 50 free credits). Arcmira: YouTube Transcript Search - YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. Free tier and paid plans; setup and API docs. OSINT Tools MCP Server OSINT Tools MCP ServerAwesome OSINT MCP ServersBrandShield MCP Server — Free read-only Streamable-HTTP MCP server & MIT CLI for 78+ TLD DNS/RDAP, 28-variant typosquatting, USPTO trademark, and developer/social handle OSINT OmniForge Launch Audit MCP — Read-only MIT MCP server for passive web surface, SPF/DKIM/DMARC/DNSBL email DNS, direct IANA RDAP domain, and USPTO trademark OSINT checks. Sophon MCP — Read-only MIT local MCP server () for offline PDF redaction-leak and metadata provenance inspection (unstripped text under black boxes, uncompressed metadata, incremental-save history).",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "MCP server exposing multiple OSINT tools for AI assistants like Claude",
-            "homepage": null,
-            "id": 1033877893,
-            "language": "Python",
+            "description": "Insomnia Offensive Security, SAST/Taint, 21k+ CVE, Web DAST & Internal Network Tunnel MCP Server (159 tools · Streamable HTTP + npx/uvx/Docker)",
+            "homepage": "https://mcp.insom.ai",
+            "id": 1475528484,
+            "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2025-08-07T13:52:10Z",
-            "open_issues": 1,
-            "owner": "frishtik",
-            "repo": "osint-tools-mcp-server",
-            "stars": 251,
+            "last_commit": "2026-12-01T05:26:58Z",
+            "open_issues": 0,
+            "owner": "CQR-Cybersecurity-LLC",
+            "repo": "insomnia-mcp",
+            "stars": 3,
             "topics": [
-              "ai",
+              "agent-skills",
+              "appsec",
               "claude",
-              "holehe",
-              "intelligence-gathering",
-              "investigation",
+              "cursor",
+              "cve",
+              "cybersecurity",
+              "dast",
+              "devsecops",
               "mcp",
+              "mcp-server",
+              "model-context-protocol",
               "osint",
-              "reconnaissance",
-              "security",
-              "sherlock",
-              "spiderfoot"
+              "pentesting",
+              "sast",
+              "security"
             ]
           },
-          "first_seen": "2026-08-28T21:12:13.083Z"
+          "first_seen": "2027-01-01T18:24:16.599Z"
         }
       ],
       "title": "MCP servers"
@@ -47,20 +51,20 @@
             {
               "node_type": "item",
               "title": "Aliens eye",
-              "description": "arxhr007/Aliens_eye",
+              "description": "FootprintIQ - username, email, phone or photo across 400+ public sources, each result scored 0–100 for confidence, with an AI analyst that summarises the findings; free scan, no sign-up",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "AI powered OSINT engine to discover and map  7,700+ social media identities across the web",
+                "description": "AI powered OSINT engine to discover and map 8,000+ social media identities across the web",
                 "homepage": "https://arxhr007.github.io/aliens-eye",
                 "id": 409072882,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-26T21:04:17Z",
+                "last_commit": "2026-12-29T22:13:12Z",
                 "open_issues": 0,
                 "owner": "arxhr007",
                 "repo": "Aliens_eye",
-                "stars": 5038,
+                "stars": 5367,
                 "topics": [
                   "account-enumeration",
                   "cli",
@@ -90,7 +94,7 @@
             {
               "node_type": "item",
               "title": "Taranis AI",
-              "description": "self-hostedCyclect: Ultimate AI OSINT Search Engine - onlineResearch Pilot v2.5 - online",
+              "description": "self-hostedCyclect: Ultimate AI OSINT Search Engine - onlineResearch Pilot v2.5 - onlineDrevon - macOS appUserSearch.com - hosted OSINT platform with AI-assisted analysis, username/email/phone research, cases and reports; limited free searches and paid premium data. Proofile - AI-assisted public-records and social OSINT due diligence dossier tool (free live preview, one-time unlock, no subscription)",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -99,11 +103,11 @@
                 "id": 700760709,
                 "language": "Python",
                 "license": "EUPL-1.2",
-                "last_commit": "2026-12-02T06:57:30Z",
-                "open_issues": 194,
+                "last_commit": "2026-12-24T06:45:15Z",
+                "open_issues": 238,
                 "owner": "taranis-ai",
                 "repo": "taranis-ai",
-                "stars": 1250,
+                "stars": 1262,
                 "topics": [
                   "artificial-intelligence",
                   "cybersecurity",
@@ -124,7 +128,7 @@
             {
               "node_type": "item",
               "title": "OSINTGPT",
-              "description": "Robin:AI-Powered Dark Web OSINT ToolPerplexity Sonar OSINT AssistantDarkGPTMaigret LLM Sherlock Mail OSINT AI CLIAI OSINT Security AnalyzerArkhamMirror GeoSentinel 2.0PANO",
+              "description": "Jev Social - Read-only social research agent where Jev selects bounded Instagram, TikTok, and LinkedIn operations, the local executes them in the user's Chrome, and source-linked evidence becomes cited reports. Robin:AI-Powered Dark Web OSINT ToolPerplexity Sonar OSINT AssistantDarkGPTMaigret LLM Sherlock Mail OSINT AI CLIAI OSINT Security AnalyzerArkhamMirror GeoSentinel 2.0PANO",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -137,7 +141,7 @@
                 "open_issues": 2,
                 "owner": "estebanpdl",
                 "repo": "osintgpt",
-                "stars": 538,
+                "stars": 542,
                 "topics": [
                   "embeddings",
                   "osint",
@@ -160,7 +164,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T08:06:51.123Z",
+    "last_updated": "2027-01-01T18:24:16.599Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of articles, videos, and tools related to the use of AI for OSINT.",
@@ -168,11 +172,11 @@
       "id": 1044482566,
       "language": null,
       "license": null,
-      "last_commit": "2026-05-05T12:34:09Z",
-      "open_issues": 17,
+      "last_commit": "2026-12-24T06:13:26Z",
+      "open_issues": 31,
       "owner": "ubikron",
       "repo": "Awesome-AI-OSINT",
-      "stars": 817,
+      "stars": 828,
       "topics": [
         "ai",
         "awesome-list",
@@ -181,7 +185,7 @@
         "osint"
       ]
     },
-    "original_repository_sha": "65665ac4d790f918ff9ef288acfa54a57d6e8429",
+    "original_repository_sha": "1c29844c2da21889b798d16fbc8ead6ec63ea3a3",
     "enhanced_repository": "enhansome/enhansome-Awesome-AI-OSINT",
     "enhanced_repository_description": null,
     "title": "Awesome AI OSINT with stars"

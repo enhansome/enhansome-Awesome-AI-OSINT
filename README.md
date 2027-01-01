@@ -26,7 +26,7 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 [ChatGPT Prompting Cheat Sheet for OSINT](https://knowlesys.com/osint/chatgpt_prompting_cheat_sheet.html)\
 [Utilizing ChatGPT for OSINT Investigations](https://osintteam.blog/utilizing-chatgpt-for-osint-investigations-8299ce16dd28)\
 [Intel Sourcing Agent](https://chatgpt.com/g/g-HcFHDwAdM-intel-sourcing-agent)\
-[OSINT360 Cyber Intelligence GPT](https://github.com/oryon-osint/OSINT360-GPT) ⭐ 123 | 🐛 0 | 📅 2026-10-09
+[OSINT360 Cyber Intelligence GPT](https://github.com/oryon-osint/OSINT360-GPT) ⭐ 130 | 🐛 0 | 📅 2026-10-09
 
 ### Grok
 
@@ -37,6 +37,7 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 ### Claude
 
 [Claude AI for OSINT: What It Does & Where It Fits](https://www.linkedin.com/pulse/claude-ai-osint-what-does-where-fits-toddington-international-yd6yc)
+[OpenRegistry — 27 national company registries via MCP](https://openregistry.sophymarine.com)
 
 ### AI comparisons
 
@@ -65,13 +66,20 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 [Find People](https://openclawdir.com/skills/find-people-uf0ugu)\
 [OSINT Investigator](https://clawskills.sh/skills/cineglobe-osint-investigator)\
 [OSINT Human Research](https://clawskills.sh/skills/andrewchen-oss-nuwa-world-osint-human-research)\
-[OSINT skill for Claude Code, OpenClaw, Codex, OpenCode](https://github.com/smixs/osint-skill) ⭐ 177 | 🐛 0 | 🌐 Shell | 📅 2026-03-10
+[OSINT skill for Claude Code, OpenClaw, Codex, OpenCode](https://github.com/smixs/osint-skill) ⭐ 187 | 🐛 0 | 🌐 Shell | 📅 2026-03-10
 
 ***
 
 ## MCP servers
 
-[OSINT Tools MCP Server](https://github.com/frishtik/osint-tools-mcp-server) ⭐ 251 | 🐛 1 | 🌐 Python | 📅 2025-08-07
+[Insomnia Security MCP (CQR Cybersecurity LLC)](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01 - 159 native cybersecurity, multi-language SAST/taint, live secret validation, SCA/SBOM, Web DAST, OSINT, 21,100+ 1-Day CVE verification, 29-protocol enumeration & Outbound Internal Network Tunnel v4.0 MCP tools (`https://mcp.insom.ai/mcp`, 50 free credits).
+[Arcmira: YouTube Transcript Search](https://arcmira.com/) - YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. Free tier and paid plans; [setup and API docs](https://arcmira.com/docs/mcp-server).
+[OSINT Tools MCP Server](https://github.com/frishtik/osint-tools-mcp-server) ⭐ 258 | 🐛 2 | 🌐 Python | 📅 2025-08-07
+[OSINT Tools MCP Server](https://github.com/frishtik/osint-tools-mcp-server) ⭐ 258 | 🐛 2 | 🌐 Python | 📅 2025-08-07\
+[Awesome OSINT MCP Servers](https://github.com/soxoj/awesome-osint-mcp-servers) ⭐ 598 | 🐛 29 | 📅 2026-12-29\
+[BrandShield MCP Server](https://github.com/zColdWater/brandshield-cli) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-16 — Free read-only Streamable-HTTP MCP server & MIT CLI for 78+ TLD DNS/RDAP, 28-variant typosquatting, USPTO trademark, and developer/social handle OSINT
+[OmniForge Launch Audit MCP](https://github.com/zColdWater/mcp-launch-audit) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-16 — Read-only MIT MCP server for passive web surface, SPF/DKIM/DMARC/DNSBL email DNS, direct IANA RDAP domain, and USPTO trademark OSINT checks.
+[Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-31 — Read-only MIT local MCP server (`npx -y @sophon-llc/sophon-mcp`) for offline PDF redaction-leak and metadata provenance inspection (unstripped text under black boxes, uncompressed metadata, incremental-save history).
 
 ***
 
@@ -101,17 +109,18 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 [GeoSpy](https://geospy.ai/)\
 [Picarta](https://picarta.ai/)\
 [FindLocation](https://findpiclocation.com/)\
+[Wherepix](https://wherepix.app/)\
 [GEOGPT Free](https://www.yeschat.ai/gpts-9t55QZdKjT7-GeoGPT)\
 [GeoFinder](https://geofinderai.com/)\
 [EarthKit](https://earthkit.app/)
 [Planet: AI sattelite object detection](https://www.planet.com/products/)
-[Geointel Python package](https://github.com/atiilla/GeoIntel) ⭐ 1,171 | 🐛 2 | 🌐 HTML | 📅 2026-03-09
+[Geointel Python package](https://github.com/atiilla/GeoIntel) ⭐ 1,204 | 🐛 2 | 🌐 HTML | 📅 2026-03-09
 
 ### AI worldwide events monitoring dashboards
 
 [Wordmonitor](https://www.worldmonitor.app/)\
 [IranWarMap](https://iranwarmap.com/)\
-[GlobalThreatMap](https://github.com/unicodeveloper/globalthreatmap) ⭐ 1,884 | 🐛 22 | 🌐 TypeScript | 📅 2026-07-02
+[GlobalThreatMap](https://github.com/unicodeveloper/globalthreatmap) ⭐ 1,917 | 🐛 23 | 🌐 TypeScript | 📅 2026-12-21
 
 ### Face search/analysis tools
 
@@ -122,18 +131,20 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 [The Flux Train AI Face Similarity Score](https://thefluxtrain.com/tools/ai-face-score)\
 [ChatGPT based ethnicity guessr](https://chatgpt.com/g/g-ckfCaNtJt-ethnicity-guesser)\
 [Ethnicity Analysis](https://justbuildthings.com/ai-image-analysis/ethnicity-analysis)\
-[Galaxy AI Face Analyzer](https://image.galaxy.ai/ai-face-analyzer)
+[Galaxy AI Face Analyzer](https://image.galaxy.ai/ai-face-analyzer)\
+[Face2social AI Reverse Face Search for Social Media](https://face2social.com/)
 
 ### Subdomain enumeration/search
 
 [God Eye](https://github.com/Vyntral/god-eye)\
-[ReconBorne](https://github.com/vylarion/reconborne) ⭐ 257 | 🐛 0 | 🌐 Python | 📅 2025-08-12\
+[ReconBorne](https://github.com/vylarion/reconborne) ⭐ 311 | 🐛 0 | 🌐 Python | 📅 2025-08-12\
 [AISubs](https://github.com/topscoder/aisubs) ⭐ 3 | 🐛 0 | 🌐 Go | 📅 2024-06-04\
 [SmartSubAI](https://github.com/OCEANOFANYTHING/SmartSubAI) ⭐ 7 | 🐛 2 | 🌐 Python | 📅 2026-06-18
 
 ### Username search
 
-[Aliens eye](https://github.com/arxhr007/Aliens_eye) ⭐ 5,038 | 🐛 0 | 🌐 Python | 📅 2026-11-26
+[Aliens eye](https://github.com/arxhr007/Aliens_eye) ⭐ 5,367 | 🐛 0 | 🌐 Python | 📅 2026-12-29\
+[FootprintIQ](https://footprintiq.app/username-search) - username, email, phone or photo across 400+ public sources, each result scored 0–100 for confidence, with an AI analyst that summarises the findings; free scan, no sign-up
 
 ### Google Dorks AI tools
 
@@ -152,7 +163,10 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 [How to detect deepfakes with AI](https://www.digitaldigging.org/p/how-to-detect-ai-deepfakes-with-ai)\
 [AI Detector](https://aidetector.com/)\
 [Sensity.ai tool](https://sensity.ai/)\
-[DeepWare](https://deepware.ai/)
+[DeepWare](https://deepware.ai/)\
+[wedetect.ai](https://wedetect.ai/ai-or-not) - free, no-login AI image detector; probability, not a yes/no; image deleted after analysis\
+[isthisaigenerated.app](https://isthisaigenerated.app/site/ai-image-detector/) - free browser-based image, sampled-video, text and document checker; every result is a warning signal with published limits, not proof of origin\
+[CheckThatPhoto](https://checkthatphoto.com/)
 
 ### Multitask AI Tools
 
@@ -162,42 +176,57 @@ Ubikron not only replaces a bunch of browser extensions for analysing browser hi
 
 [Ubikron](https://www.ubikron.com/) - Chrome Extension
 
-[Taranis AI](https://github.com/taranis-ai/taranis-ai) ⭐ 1,250 | 🐛 194 | 🌐 Python | 📅 2026-12-02 - self-hosted\
+[Taranis AI](https://github.com/taranis-ai/taranis-ai) ⭐ 1,262 | 🐛 238 | 🌐 Python | 📅 2026-12-24 - self-hosted\
 [Cyclect: Ultimate AI OSINT Search Engine](https://cylect.io/) - online\
-[Research Pilot v2.5](https://digitaldigging.org/research/) - online
+[Research Pilot v2.5](https://digitaldigging.org/research/) - online\
+[Drevon](https://www.drevon.dev) - macOS app\
+[UserSearch.com](https://usersearch.com/) - hosted OSINT platform with AI-assisted analysis, username/email/phone research, cases and reports; limited free searches and paid premium data.
+[Proofile](https://proofile.ai/diligence) - AI-assisted public-records and social OSINT due diligence dossier tool (free live preview, one-time unlock, no subscription)
 
 ### Command line/self hosted tools
 
-[OSINTGPT](https://github.com/estebanpdl/osintgpt) ⭐ 538 | 🐛 2 | 🌐 Python | 📅 2026-11-03\
-[Robin:AI-Powered Dark Web OSINT Tool](https://github.com/apurvsinghgautam/robin) ⭐ 8,185 | 🐛 2 | 🌐 Python | 📅 2026-10-03\
-[Perplexity Sonar OSINT Assistant](https://github.com/AXRoux/OSINT-Assistant) ⭐ 95 | 🐛 1 | 🌐 Python | 📅 2025-04-06\
-[DarkGPT](https://github.com/binaco/DarkGPT) ⭐ 251 | 🐛 0 | 📅 2024-03-12\
-[Maigret LLM](https://github.com/BurtTheCoder/mcp-maigret) ⭐ 276 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23
-[Sherlock Mail](https://github.com/Hamed233/Sherlock-Mail-AI-Powered-Email-Intelligence) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2024-12-06
+[OSINTGPT](https://github.com/estebanpdl/osintgpt) ⭐ 542 | 🐛 2 | 🌐 Python | 📅 2026-11-03\
+[Jev Social](https://github.com/socai-io/jev-social) ⭐ 264 | 🐛 13 | 🌐 JavaScript | 📅 2026-12-22 - Read-only social research agent where Jev selects bounded Instagram, TikTok, and LinkedIn operations, the local `socai CLI` executes them in the user's Chrome, and source-linked evidence becomes cited reports.
+[Robin:AI-Powered Dark Web OSINT Tool](https://github.com/apurvsinghgautam/robin) ⭐ 8,698 | 🐛 4 | 🌐 Python | 📅 2026-10-03\
+[Perplexity Sonar OSINT Assistant](https://github.com/AXRoux/OSINT-Assistant) ⭐ 99 | 🐛 1 | 🌐 Python | 📅 2025-04-06\
+[DarkGPT](https://github.com/binaco/DarkGPT) ⭐ 266 | 🐛 0 | 📅 2024-03-12\
+[Maigret LLM](https://github.com/BurtTheCoder/mcp-maigret) ⭐ 286 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-25
+[Sherlock Mail](https://github.com/Hamed233/Sherlock-Mail-AI-Powered-Email-Intelligence) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2024-12-06
 [OSINT AI CLI](https://github.com/Mawgaming/osint-ai-cli) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2025-02-14\
 [AI OSINT Security Analyzer](https://github.com/Armaan29-09-2005/AI-OSINT-Security-Analyzer) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2026-10-12\
 [ArkhamMirror](https://github.com/1n3202/ArkhamMirror)
-[GeoSentinel 2.0](https://github.com/acuestamd/geosentinel) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-30\
-[PANO](https://github.com/ALW1EZ/PANO) ⭐ 630 | 🐛 1 | 🌐 Python | 📅 2026-02-13
+[GeoSentinel 2.0](https://github.com/acuestamd/geosentinel) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-29\
+[PANO](https://github.com/ALW1EZ/PANO) ⭐ 633 | 🐛 1 | 🌐 Python | 📅 2026-02-13
 
 ***
 
 # Our other repositories
 
-[Ubikron Advanced Enrichments](https://github.com/ubikron/Advanced-Enrichments) ⭐ 41 | 🐛 1 | 📅 2026-03-06\
-[Awesome OSINT Chrome Extensions](https://github.com/ubikron/awesome-osint-chrome-extensions) ⭐ 260 | 🐛 9 | 📅 2026-05-05\
-[OSINT People](https://github.com/ubikron/OSINT-People) ⭐ 45 | 🐛 0 | 📅 2026-05-09\
-[OSINT Companies](https://github.com/ubikron/OSINT-Companies) ⭐ 26 | 🐛 3 | 📅 2026-03-06\
+[Ubikron Advanced Enrichments](https://github.com/ubikron/Advanced-Enrichments) ⭐ 42 | 🐛 1 | 📅 2026-03-06\
+[Awesome OSINT Chrome Extensions](https://github.com/ubikron/awesome-osint-chrome-extensions) ⭐ 272 | 🐛 16 | 📅 2026-05-05\
+[OSINT People](https://github.com/ubikron/OSINT-People) ⭐ 48 | 🐛 0 | 📅 2026-05-09\
+[OSINT Companies](https://github.com/ubikron/OSINT-Companies) ⭐ 26 | 🐛 5 | 📅 2026-03-06\
 [OSINT Newsletters](https://github.com/ubikron/OSINT-newsletters) ⭐ 37 | 🐛 0 | 📅 2026-03-30\
-[OSINT Books](https://github.com/ubikron/OSINT-Books) ⭐ 324 | 🐛 1 | 📅 2026-05-18\
+[OSINT Books](https://github.com/ubikron/OSINT-Books) ⭐ 329 | 🐛 1 | 📅 2026-05-18\
 [OSINT Conferences](https://github.com/ubikron/OSINT-Conferences) ⭐ 26 | 🐛 1 | 📅 2026-05-11
-[OSINT CTFs](https://github.com/ubikron/OSINT-CTFs) ⭐ 83 | 🐛 0 | 📅 2026-03-27
+[OSINT CTFs](https://github.com/ubikron/OSINT-CTFs) ⭐ 84 | 🐛 0 | 📅 2026-03-27
 
 Don't miss our updates!
 
 [Linkedin](https://www.linkedin.com/company/ubikron/posts/?feedView=all)\
 [YouTube](https://www.youtube.com/watch?v=inLkAmcAgjw)
 
+## Public Data APIs (Apify)
+
+* [Company Social Profile Finder](https://apify.com/publicrecords/company-social-profile-finder) - Company domain or name to its LinkedIn, X, YouTube, Instagram and Facebook links, with confidence scores (Apify Actor, API + MCP).
+* [Google Ads Transparency Scraper](https://apify.com/publicrecords/google-ads-transparency-scraper) - Google ads a competitor runs, from the Ads Transparency Center, with first and last shown dates (Apify Actor, API + MCP).
+* [City Council Meetings Scraper (Legistar)](https://apify.com/publicrecords/legistar-meetings-scraper) - City council meetings, agenda items and documents for any Legistar city (Apify Actor, API + MCP).
+* [USAspending Awards Scraper](https://apify.com/publicrecords/usaspending-awards-scraper) - US federal contract and grant awards by agency, recipient, NAICS and period (Apify Actor, API + MCP).
+* [EU TED Tenders Scraper](https://apify.com/publicrecords/eu-ted-notices-scraper) - EU procurement notices from TED: buyer, CPV, value, deadline, link (Apify Actor, API + MCP).
+* [UK Tenders Scraper](https://apify.com/publicrecords/uk-find-a-tender-scraper) - UK government tenders from Find a Tender and Contracts Finder: buyer, value, deadline (Apify Actor, API + MCP).
+* [Federal Contracts Feed (SAM.gov + Grants.gov)](https://apify.com/publicrecords/govcon-opportunity-feed) - New US federal contract and grant notices from SAM.gov and Grants.gov in one feed (Apify Actor, API + MCP).
+* [Grants.gov Scraper](https://apify.com/publicrecords/grants-gov-scraper) - Open US federal grants: agency, deadline, eligibility and source link (Apify Actor, API + MCP).
+
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
